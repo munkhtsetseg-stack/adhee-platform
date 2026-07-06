@@ -47,6 +47,12 @@ export default function Home() {
           </p>
         </section>
       </section>
+      <a
+  href="/requirements"
+  className="mt-6 inline-block rounded-xl bg-slate-900 px-6 py-3 font-semibold text-white"
+>
+  Start Requirement Analysis
+</a>
     </main>
   );
 }
